@@ -28,3 +28,6 @@ You should now be all good to go!
 1. Download the Windows-Other version from releases
 2. Extract the contents of this ZIP into the Airport CEO exe folder. It could be in a lot of different places depending on where you installed it. You can search for AirportCEO.exe if you can't find it.
 3. For any additional mods that you want, go to their respective forum or Github pages and download the `[NameHere].dll` file. Then go to your exe folder > BepInEx > Plugins and drop it in there with the other DLLs. You are responsible for updating your mods and the mod loader components itself.
+
+## Mac Steam Installation
+Coming soon!

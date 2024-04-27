@@ -9,7 +9,7 @@ The installation process may look different depending on your OS and where you g
 **Functionality of automatic update systems**
 | ACEO Purchase Location | Windows | Mac    |
 | :--------------------: | :---:   | :----: |
-| Steam                  | Full    | Full (untested)|
+| Steam                  | Full    | Full   |
 | GOG                    | Manual  | Manual |
 
 

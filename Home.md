@@ -3,6 +3,14 @@ Welcome to the AirportCEO Mod Loader wiki! This page is a user guide. Please ref
 # Introduction
 The AirportCEO Mod Loader aims to improve ACEO Modding by moving it to [BepInEx](https://github.com/BepInEx/BepInEx), an open-source mod loading system, and the Steam Workshop (But it is not required to use the Steam Workshop). It will (hopefully) be the home of Airport CEO modding for the years to come.
 
+# Coming from UMF?
+**THIS IS IMPORTANT:** For users coming from UMF, please uninstall UMF and verify your game files to make sure no artifacts remain! To do this:
+1. Open Exe folder (Steam > Right-click on the game in the left column of games > Properties > Installed Files > Browse)
+2. Go to the folder > UModFramework (or similar) > Uninstall
+3. Click Steam > Right-click on the game in the left column of games > Properties > Installed Files > Verify Integrity of Game Files
+
+Note: If step 2 doesn't work, simply remove the UMF folder and continue with step #3
+
 # Installation
 The installation process may look different depending on your OS and where you got Airport CEO from. However, this system should work for everyone regardless of system.
 
@@ -40,3 +48,15 @@ Installing on Mac is a bit complicated... This will require more steps.
 ## Mac Other Installation
 Use the same instructions as above, but download the Mac-Other version from releases in step #1. Also skip step #4-5.
 For any additional mods that you want, go to their respective forum or Github pages and download the [NameHere].dll file. Then go to your app folder > BepInEx > Plugins and drop it in there with the other DLLs. You are responsible for updating your mods and the mod loader components themselves.
+
+# Uninstallation
+If you wish to uninstall the mod loader entirely, unsubscribe to all mods on steam. Then go to the EXE directory and delete the folders called:
+* BepInEx
+* BepInEx_Shim_Backup
+
+and the files called
+
+* winhttp.dll
+* doorstop_config.ini
+* blacklist.txt
+* changelog.txt

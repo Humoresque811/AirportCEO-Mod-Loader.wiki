@@ -63,5 +63,6 @@ and the files called
 * changelog.txt
 * run_bepinex.sh
 
-Note: Not all of these files/folders may exist. That is normal! (Some are mac specific, some are windows specific)
+Note: Not all of these files/folders may exist. That is normal! (Some are mac specific, some are windows specific).
+
 Then Click Steam > Right-click on the game in the left column of games > Properties > Installed Files > Verify Integrity of Game Files

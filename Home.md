@@ -53,6 +53,7 @@ For any additional mods that you want, go to their respective forum or Github pa
 If you wish to uninstall the mod loader entirely, unsubscribe to all mods on steam. Then go to the EXE directory and delete the folders called:
 * BepInEx
 * BepInEx_Shim_Backup
+* doorstop_libs
 
 and the files called
 
@@ -60,3 +61,7 @@ and the files called
 * doorstop_config.ini
 * blacklist.txt
 * changelog.txt
+* run_bepinex.sh
+
+Note: Not all of these files/folders may exist. That is normal! (Some are mac specific, some are windows specific)
+Then Click Steam > Right-click on the game in the left column of games > Properties > Installed Files > Verify Integrity of Game Files

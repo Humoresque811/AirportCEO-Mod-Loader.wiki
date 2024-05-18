@@ -6,7 +6,7 @@ The AirportCEO Mod Loader aims to improve ACEO Modding by moving it to [BepInEx]
 # Coming from UMF?
 **THIS IS IMPORTANT:** For users coming from UMF, please uninstall UMF and verify your game files to make sure no artifacts remain! To do this:
 1. Open Exe folder (Steam > Right-click on the game in the left column of games > Properties > Installed Files > Browse)
-2. Go to the folder > UModFramework (or similar) > Uninstall
+2. Go to the folder > UModFramework (or similar) > Run Uninstall.exe
 3. Click Steam > Right-click on the game in the left column of games > Properties > Installed Files > Verify Integrity of Game Files
 
 Note: If step 2 doesn't work, simply remove the UMF folder and continue with step #3

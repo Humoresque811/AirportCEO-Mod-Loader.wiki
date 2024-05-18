@@ -3,6 +3,8 @@ Welcome to the AirportCEO Mod Loader wiki! This page is a user guide. Please ref
 # Introduction
 The AirportCEO Mod Loader aims to improve ACEO Modding by moving it to [BepInEx](https://github.com/BepInEx/BepInEx), an open-source mod loading system, and the Steam Workshop (But it is not required to use the Steam Workshop). It will (hopefully) be the home of Airport CEO modding for the years to come.
 
+The AirportCEO Mod Loader is incompatible with UMF systems (see uninstallation instructions directly below this). Things like airline mods and Custom Buildables items/floors/tileables work with both systems, but you should have either the Mod Loader installed with Mod Loader mods, or UMF installed with UMF mods.
+
 # Coming from UMF?
 **THIS IS IMPORTANT:** For users coming from UMF, please uninstall UMF and verify your game files to make sure no artifacts remain! To do this:
 1. Open Exe folder (Steam > Right-click on the game in the left column of games > Properties > Installed Files > Browse)

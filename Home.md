@@ -15,10 +15,10 @@ Note: If step 2 doesn't work, simply remove the UMF folder and continue with ste
 The installation process may look different depending on your OS and where you got Airport CEO from. However, this system should work for everyone regardless of system.
 
 **Functionality of automatic update systems**
-| ACEO Purchase Location | Windows | Mac    |
-| :--------------------: | :---:   | :----: |
-| Steam                  | Full    | Full   |
-| GOG                    | Manual  | Manual |
+| ACEO Purchase Location | Windows | Mac              |
+| :--------------------: | :---:   | :--------------: |
+| Steam                  | Full    | Full (Untested)  |
+| GOG                    | Manual  | Manual           |
 
 
 ## Windows Steam Installation

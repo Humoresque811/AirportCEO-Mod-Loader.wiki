@@ -11,7 +11,7 @@ The AirportCEO Mod Loader is incompatible with UMF systems (see uninstallation i
 2. Go to the folder > UModFramework (or similar) > Run Uninstall.exe
 3. Click Steam > Right-click on the game in the left column of games > Properties > Installed Files > Verify Integrity of Game Files
 
-Note: If step 2 doesn't work, simply remove the UMF folder and continue with step #3
+Note: If step 2 doesn't work, simply remove the UMF and Airport CEO_Data folder, and then continue with step #3
 
 # Installation
 The installation process may look different depending on your OS and where you got Airport CEO from. However, this system should work for everyone regardless of system.

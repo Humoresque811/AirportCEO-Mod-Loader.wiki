@@ -31,7 +31,7 @@ The installation process may look different depending on your OS and where you g
 
 ![image](https://github.com/Humoresque811/AirportCEO-Mod-Loader/assets/119821617/a367e596-a8e8-46ea-bf20-d6b2b78391b3)
 
-3. Go to the Steam Workshop and subscribe to the AirportCEO Mod Loader item. 
+3. Go to the Steam Workshop and subscribe to the [AirportCEO Mod Loader item](https://steamcommunity.com/sharedfiles/filedetails/?id=3109136766). 
 
 You should now be all good to go!
 ## Windows Non-Steam Installation
@@ -45,7 +45,7 @@ Installing on Mac is a bit complicated... This will require more steps.
 2. Extract the contents into the folder where Airport CEO.app is located (can be found by going to Steam > Right click on the game in the left column of games > Properties > Installed Files > Browse)
 3. Open a terminal in the game folder. First run `chmod u+x run_bepinex.sh` to allow the script to run, then run BepInEx for the first time with `./run_bepinex.sh`. Don't close the terminal window, you'll need it in step #4
 4. To make Steam run using BepInEx, you need to do a final step. Running `pwd` into the terminal window will get you the game's full path, which you should copy. Then go to Steam, right-click on Airport CEO in the left column, then properties. You should be on the general tab, and then under "launch options" type in `"<PWD>/run_bepinex.sh" %command%` **where \<PWD\> is the path you copied earlier** (The final result might look something like `"/Users/[name here]/Library/Application Support/Steam/steamapps/common/Airport CEO/run_bepinex.sh" %command%`). You may have to run the game through Steam once before it launches. This is normal
-5. Subscribe to the Mod Loader item on the Steam Workshop
+5. Subscribe to the [AirportCEO Mod Loader item](https://steamcommunity.com/sharedfiles/filedetails/?id=3109136766) on the Steam Workshop
 
 ## Mac Other Installation
 Use the same instructions as above, but download the Mac-Other version from releases in step #1. Also skip step #4-5.

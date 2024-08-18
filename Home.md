@@ -38,6 +38,10 @@ There is a video that shows how to install the Mod Loader for Windows Steam User
 3. Go to the Steam Workshop and subscribe to the [AirportCEO Mod Loader item](https://steamcommunity.com/sharedfiles/filedetails/?id=3109136766).
 4. You can now use any Code Based Mod by subscribing to it on the Steam Workshop (Thats all you have to do!), or by manually downloading a DLL of a mod and dragging it into `[EXE Path] > BepInEx > Plugins` (this folder is only created after the game is run once.)
 
+## Windows Steam Deck Installation
+To install on the Steam Deck, follow the Windows-Steam Installation. Then, follow step #5:
+5. Add the line `WINEDLLOVERRIDES="dinput8.dll=n,b" %command%` to the launch options [Right-click on Airport CEO in the left column > Properties > General]
+
 ## Windows Non-Steam Installation
 1. Download the latest Windows-Other version from [releases](https://github.com/Humoresque811/AirportCEO-Mod-Loader/releases/)
 2. Extract the contents of this ZIP into the Airport CEO exe folder. It could be in a lot of different places depending on where you installed it. You can search for AirportCEO.exe if you can't find it.

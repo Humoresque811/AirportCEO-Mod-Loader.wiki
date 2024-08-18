@@ -40,7 +40,7 @@ There is a video that shows how to install the Mod Loader for Windows Steam User
 
 ## Windows Steam Deck Installation
 To install on the Steam Deck, follow the Windows-Steam Installation. Then, follow step #5:
-5. Add the line `WINEDLLOVERRIDES="dinput8.dll=n,b" %command%` to the launch options [Right-click on Airport CEO in the left column > Properties > General]
+5. Add the line `WINEDLLOVERRIDES="winhttp.dll=n,b" %command%` to the launch options [Right-click on Airport CEO in the left column > Properties > General]
 
 ## Windows Non-Steam Installation
 1. Download the latest Windows-Other version from [releases](https://github.com/Humoresque811/AirportCEO-Mod-Loader/releases/)

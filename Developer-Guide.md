@@ -11,8 +11,8 @@ I'm really busy, so here is some temporary documentation on the most important M
 - **/SaveLoadUtils/EventDispatcher** Each event triggers when youd expect, you can subscribe. Always provides instance of SaveLoadGameDataController, but you can discard
 - **/SaveLoadUtils/SaveLoadUtils** This is the big boy! See below
 
-- *RegisterSave*: takes a json file name and a func that returns the string that you want saved. This will be auto called when needed
-- *RegisterLoad*: takes a json file name that you will want to get - this is preparatory only and is required since you might want the data after the load stuff has ran
+  - *RegisterSave*: takes a json file name and a func that returns the string that you want saved. This will be auto called when needed
+  - *RegisterLoad*: takes a json file name that you will want to get - this is preparatory only and is required since you might want the data after the load stuff has ran
 - *TryGetJSONFile*: way to retrive the json file you wanted, just call it and you should get your string save data back. Takes the name that should be the same as fed to RegisterLoad, and the out content
 
 - **/Core/DialogUtils** One option here that you need to use, *QueueDialog*. It will put the dialog in a queue that is shown to the player one by one, allowing multiple things to be shown in succession (currently only the most recent dialog will be shown). Does not support questions

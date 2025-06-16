@@ -31,7 +31,7 @@ There is a video that shows how to install the Mod Loader for Windows Steam User
 1. Download the latest Windows-Steam version from [releases](https://github.com/Humoresque811/AirportCEO-Mod-Loader/releases/)
 2. Extract the contents of this ZIP into the Airport CEO exe folder. (This is generally located at `C:\Program Files (x86)\Steam\steamapps\common\Airport CEO`, but can be found by going to Steam > Right click on the game in the left column of games > Properties > Installed Files > Browse)
 
-(Your ACEO folder should look like this)
+(Your ACEO folder should look like this upon "installation")
 
 ![image](https://github.com/Humoresque811/AirportCEO-Mod-Loader/assets/119821617/a367e596-a8e8-46ea-bf20-d6b2b78391b3)
 
